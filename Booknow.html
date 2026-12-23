@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Book Now | Eventify</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,6 +25,8 @@
     </nav>
     <section id="booknow-container">
 <div class="booknow-content">
+<form id="booking-form">
+
 <h1>Book Your Favourite Events Here</h1>
 
 <label for="name">Name</label>
@@ -55,7 +57,7 @@
               <div class="eventss">
                     <label>
                         <input type="checkbox" name="items" value="Business Conference">
-Business Conference
+                 Business Conference
                     </label>
                     <input type="number" class="quantity" data-item="Business Conference" placeholder="Quantity" min="1" max="20" step="1" disabled>
                 </div>
@@ -86,7 +88,7 @@ Business Conference
         class="quantity"
         data-item="Food Carnival"
         placeholder="Quantity"
-        min="1"max="20"step="1"disabled>
+        min="1" max="20" step="1" disabled>
 </div>
 
                  <div class="eventss">
@@ -94,9 +96,8 @@ Business Conference
                         <input type="checkbox" name="items" value="Tech Summit">
                         Tech Summit
                     </label>
-                    <input type="number" class="quantity" data-item="Tech Summit" placeholder="Quantity"min="1" max="20" step="1" disabled>
-                </div>
-
+                    <input type="number" class="quantity" data-item="Tech Summit" placeholder="Quantity" min="1" max="20" step="1" disabled>
+                 </div>
                 <div class="eventss">
                     <label>
                         <input type="checkbox" name="items" value="Comedy Night">
@@ -114,11 +115,13 @@ Business Conference
                     </label>
                     <input type="number" class="quantity" data-item="Fashion Show" placeholder="Quantity" min="1" max="20" step="1" disabled>
                 </div>
-            <button type="button" id="booking-btn">
+            </div>
+            <button type="submit" id="booking-btn">
                 Confirm Booking
                </button>
-             </div>
-
+            
+ </form>
+</div>
     </section>
     <script src="script.js"></script>
 </body>

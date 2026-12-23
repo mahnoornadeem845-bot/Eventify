@@ -673,8 +673,7 @@ body {
 .eventss {
     margin-bottom: 15px;
     padding: 12px;
-    background-color: #F3EEFF;
-    border-radius: 10px;
+       border-radius: 10px;
 }
 
 .eventss label {
@@ -682,12 +681,14 @@ body {
     align-items: center;
     gap: 10px;
     margin: 0;
+    margin-top: 20px;
 }
 
 .eventss input[type="checkbox"] {
     accent-color: #4B087E;
     width: 17px;
     height: 17px;
+   
 }
 #booking-btn {
     width: 100%;
@@ -705,4 +706,39 @@ body {
 
 #booking-btn:hover {
     background-color: #7655D9;
+}
+/* General Responsive Improvements */
+
+@media (max-width: 600px) {
+
+    .hero-section {
+        height: auto;
+        min-height: 450px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .about-hero {
+        height: 350px;
+    }
+
+    .about-content {
+        left: 5%;
+        right: 5%;
+    }
+
+    .about-content h1 {
+        font-size: 28px;
+    }
+
+    .booknow-content {
+        padding: 25px 18px;
+    }
+
+    .contact-item {
+        width: 100%;
+    }
+
 }

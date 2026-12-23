@@ -1,6 +1,7 @@
-// ===============================
-// SIGNUP PAGE
-// ===============================
+
+ // ===============================
+ // SIGNUP PAGE
+ // ===============================
 
 // Select Signup Elements
 let fullname = document.getElementById("fullname");
@@ -78,9 +79,8 @@ let bookingName = document.getElementById("name");
 let phoneNumber = document.getElementById("phone-number");
 
 let checkboxes = document.querySelectorAll('input[name="items"]');
-let quantities = document.querySelectorAll(".quantity");
 
-let bookingBtn = document.getElementById("booking-btn");
+let bookingForm = document.getElementById("booking-form");
 
 
 // Checkbox Change Event
@@ -126,10 +126,12 @@ let eventPrices = {
 };
 
 
-// Confirm Booking Button
-if (bookingBtn) {
+// Booking Form Submit Event
+if (bookingForm) {
 
-    bookingBtn.addEventListener("click", function() {
+    bookingForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
 
         // Check Empty Fields
         if (
@@ -153,10 +155,14 @@ if (bookingBtn) {
                     `.quantity[data-item="${checkbox.value}"]`
                 );
 
+                if (!quantity) {
+                    validQuantity = false;
+                    return;
+                }
+
                 let tickets = Number(quantity.value);
 
                 if (
-                    !quantity ||
                     !Number.isInteger(tickets) ||
                     tickets < 1 ||
                     tickets > 20
@@ -204,7 +210,12 @@ if (bookingBtn) {
     });
 
 }
-// Select Contact Elements
+
+
+// ===============================
+// CONTACT PAGE
+// ===============================
+
 // Select Contact Elements
 let contactName = document.getElementById("name");
 let contactEmail = document.getElementById("email");
@@ -212,7 +223,8 @@ let contactPhone = document.getElementById("phone-number");
 let contactMessage = document.getElementById("message");
 
 let submitBtn = document.getElementById("submit-btn");
-// Contact Form Submit Event
+
+// Contact Button Click Event
 if (submitBtn) {
 
     submitBtn.addEventListener("click", function() {
@@ -227,15 +239,16 @@ if (submitBtn) {
         }
 
         else {
+
             alert("Your Message Submitted Successfully!");
 
             contactName.value = "";
             contactEmail.value = "";
             contactPhone.value = "";
             contactMessage.value = "";
+
         }
 
     });
-
 
 }
