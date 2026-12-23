@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Navbar -->
+    <nav id="navbar">
+        <p id="logo">Eventify 🎉</p>
+
+        <a href="index.html" id="home">Home</a>
+        <a href="events.html" id="events">Events</a>
+        <a href="about.html" id="about">About Us</a>
+        <a href="contact.html" id="contactme">Contact</a>
+
+        <div id="details">
+            <a href="login.html" id="login">Login</a>
+            <a href="signup.html" id="signup">Sign Up</a>
+                 </div>
+
+        <a href="Booknow.html" id="order">Book Now</a>
+    </nav>
+    <section id="booknow-container">
+<div class="booknow-content">
+<h1>Book Your Favourite Events Here</h1>
+
+<label for="name">Name</label>
+<input type="text" id="name" placeholder="Enter your Name">
+<label for="phone-number">Phone Number</label>
+<input type="tel" id="phone-number" placeholder="Enter your Phone Number">
+
+            <h3>Select Your Items</h3>
+
+            <div class="eventss">
+
+                <div class="eventss">
+                    <label>
+                        <input type="checkbox" name="items" value="Musical Night">
+                       Musical Night
+                    </label>
+                    <input type="number" class="quantity" data-item="Musical Night" placeholder="Quantity" min="1" max="20" step="1" disabled>
+                </div>
+
+                <div class="eventss">
+                    <label>
+                        <input type="checkbox" name="items" value="Art Exhibition">
+                       Art Exhibition
+                    </label>
+                    <input type="number" class="quantity" data-item="Art Exhibition" placeholder="Quantity" min="1" max="20" step="1" disabled>
+                </div>
+
+              <div class="eventss">
+                    <label>
+                        <input type="checkbox" name="items" value="Business Conference">
+Business Conference
+                    </label>
+                    <input type="number" class="quantity" data-item="Business Conference" placeholder="Quantity" min="1" max="20" step="1" disabled>
+                </div>
+
+                 <div class="eventss">
+                    <label>
+                        <input type="checkbox" name="items" value="Photography Workshop">
+                      Photography workshop
+                    </label>
+                    <input type="number" class="quantity" data-item="Photography Workshop" placeholder="Quantity" min="1" max="20" step="1" disabled>
+                </div>
+
+                <div class="eventss">
+                    <label>
+                        <input type="checkbox" name="items" value="Book Fair">
+                       Book Fair
+                    </label>
+                    <input type="number" class="quantity" data-item="Book Fair" placeholder="Quantity" min="1" max="20" step="1" disabled>
+                </div>
+
+                 <div class="eventss">
+    <label>
+        <input type="checkbox" name="items" value="Food Carnival">
+        Food Carnival
+    </label>
+
+    <input type="number"
+        class="quantity"
+        data-item="Food Carnival"
+        placeholder="Quantity"
+        min="1"max="20"step="1"disabled>
+</div>
+
+                 <div class="eventss">
+                    <label>
+                        <input type="checkbox" name="items" value="Tech Summit">
+                        Tech Summit
+                    </label>
+                    <input type="number" class="quantity" data-item="Tech Summit" placeholder="Quantity"min="1" max="20" step="1" disabled>
+                </div>
+
+                <div class="eventss">
+                    <label>
+                        <input type="checkbox" name="items" value="Comedy Night">
+
+                       Comedy Night
+
+
+                    </label>
+                    <input type="number" class="quantity" data-item="Comedy Night" placeholder="Quantity" min="1" max="20" step="1" disabled>
+                </div>
+              <div class="eventss">
+                    <label>
+                        <input type="checkbox" name="items" value="Fashion Show">
+                     Fashion Show
+                    </label>
+                    <input type="number" class="quantity" data-item="Fashion Show" placeholder="Quantity" min="1" max="20" step="1" disabled>
+                </div>
+            <button type="button" id="booking-btn">
+                Confirm Booking
+               </button>
+             </div>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>

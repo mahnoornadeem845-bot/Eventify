@@ -1,0 +1,708 @@
+
+/* Universal Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F7F3EB;
+    color: purple;
+}
+
+/* Navbar */
+#navbar {
+    min-height: 80px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Logo */
+#logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: purple;
+}
+
+/* Navbar Links */
+#navbar a {
+    text-decoration: none;
+    color:purple;
+    font-size: 16px;
+    padding: 10px 12px;
+    transition: 0.3s;
+}
+
+#navbar a:hover {
+    color: #7655D9;
+}
+
+/* Login and Signup */
+#details {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+
+
+/* Navbar Book Now */
+#order {
+    background-color: #7655D9;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px 15px 0;
+    transition: 0.3s;
+    
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(
+        135deg,
+        #4B087E,
+        #7655D9,
+        #C9A7FF
+    );
+    padding: 60px 40px;
+    text-align: center;
+    height:550px;
+  
+}
+
+/* Hero Content */
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+
+}
+
+/* Hero Heading */
+.hero-content h1 {
+    font-size: 50px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+    font-style: italic;
+    color: white;
+    margin-bottom: 20px;
+    padding-top:30px;
+}
+
+/* Hero Paragraph */
+.hero-content p{
+    font-size: 16px;
+    padding-top: 30px;
+      line-height: 1.6;
+    letter-spacing: 1px;
+    font-style: oblique;
+    color: aliceblue;
+    text-align: center;
+
+}
+.hero-content h2{
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 25px;
+    font-style: italic;
+    color: white;
+    line-height: 1.6;
+    letter-spacing: 1px;
+    padding-bottom: 30px;
+}
+
+/* Event Cards Section */
+#event-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 40px;
+    flex-wrap: wrap;
+    background-color: #F3EEFF; 
+    margin-top: 47px;  
+    
+       }
+
+/* Individual Event Card */
+.event-content {
+    width: calc(30% - 15px);
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s;
+    margin-left: 30px;
+}
+
+/* Card Hover Effect */
+.event-content:hover {
+    transform: translateY(-5px);
+}
+
+/* Event Images */
+.event-content img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Event Details */
+.event-content p {
+    color: #202A44;
+    padding: 8px 15px;
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* Book Now Button */
+.event-content .book {
+    display: inline-block;
+    background-color: #7655D9;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 20px 15px 0;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.event-content .book:hover {
+    background-color: #5D3DB5;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+    .event-content {
+        width: calc(50% - 10px);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    #navbar {
+        justify-content: center;
+        padding: 15px;
+    }
+
+    #logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-section {
+        padding: 40px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+  
+    #event-card {
+        padding: 20px;
+    }
+
+    .event-content {
+        width: 100%;
+    }
+}
+
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+#contact {
+    min-height: 90vh;
+    padding: 60px 50px;
+    background: linear-gradient(135deg, #F7F3EB, #F3EEFF);
+}
+
+/* Main Container */
+
+.contact-container {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+/* =========================
+   LEFT SIDE
+   CONTACT INFORMATION
+========================= */
+
+.contact-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Contact Heading */
+
+.h1 {
+    font-size: 38px;
+    color: #4B087E;
+    margin-bottom: 15px;
+}
+
+/* Introduction Paragraph */
+
+.p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    max-width: 480px;
+}
+
+/* Contact Cards */
+
+.contact-item {
+    width: 80%;
+    background-color: white;
+    padding: 18px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 4px 12px rgba(75, 8, 126, 0.10);
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    transform: translateX(6px);
+    box-shadow: 0 6px 16px rgba(75, 8, 126, 0.18);
+}
+
+.contact-item i {
+    font-size: 24px;
+    color: #7655D9;
+    width: 30px;
+    text-align: center;
+}
+
+.contact-item h3 {
+    font-size: 16px;
+    color: #4B087E;
+    min-width: 75px;
+}
+
+.contact-item span {
+    font-size: 14px;
+    color: #555;
+}
+
+/* =========================
+   RIGHT SIDE
+   CONTACT FORM
+========================= */
+
+.contact-form {
+    flex: 1;
+    max-width: 520px;
+    width: 100%;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(75, 8, 126, 0.12);
+}
+
+/* Form Heading */
+
+.contact-form h2 {
+    font-size: 28px;
+    color: purple;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Form Labels */
+
+.contact-form label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    color: purple;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid purple;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input Focus Effect */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #7655D9;
+    box-shadow: 0 0 7px rgba(118, 85, 217, 0.25);
+}
+
+/* Message Box */
+
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 800px) {
+
+    .contact-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contact-info {
+        align-items: stretch;
+    }
+
+    .h1 {
+        font-size: 32px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    #contact {
+        padding: 35px 18px;
+    }
+
+    .contact-form {
+        padding: 25px 18px;
+    }
+
+    .contact-item {
+        flex-wrap: wrap;
+    }
+
+}
+.about-hero {
+    position: relative;
+    width: 100%;
+    height: 450px;
+}
+
+.about-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-content {
+    position: absolute;
+    top: 50%;
+    left: 4%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 600px;
+}
+
+.about-content h1 {
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    font-style: normal;
+}
+
+/* OUR MISSION */
+
+#mission {
+    padding: 70px 50px;
+    background-color: #F7F3EB;
+}
+
+.mission-container {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Mission Image */
+
+.mission-image {
+    flex: 1;
+}
+
+.mission-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(75, 8, 126, 0.18);
+}
+
+/* Mission Content */
+
+.mission-content {
+    flex: 1;
+}
+
+.mission-content h2 {
+    font-size: 36px;
+    color: purple;
+    margin-bottom: 20px;
+}
+
+.mission-content p {
+    font-size: 17px;
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.mission-content h3 {
+    color: purple;
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .mission-container {
+        flex-direction: column;
+    }
+
+    #mission {
+        padding: 40px 20px;
+    }
+
+    .mission-image img {
+        height: 250px;
+    }
+}
+.events-hero {
+    background: linear-gradient(135deg, #4B087E, #7655D9);
+    padding: 60px 30px;
+    text-align: center;
+    color: white;
+}
+.events-hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+.login-card,
+.signup-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(75, 8, 126, 0.12);
+    margin: auto;
+    margin-top: 40px;
+    
+}
+.login-card h1,
+.signup-card h1 {
+    font-size: 28px;
+    color: #4B087E;
+    margin-bottom: 25px;
+    text-align: center;
+}
+.login-card p,
+.signup-card p{
+     font-size: 18px;
+    color: purple;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Form Labels */
+
+.login-card label,
+.signup-card label{
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    color: purple;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+.login-card input,
+.signup-card input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid purple;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input Focus Effect */
+
+.login-card input:focus,
+.signup-card input:focus {
+    border-color: #7655D9;
+    box-shadow: 0 0 7px rgba(118, 85, 217, 0.25);
+}
+
+#signup-btn,
+#login-btn,
+#submit-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #4B087E;
+    color: #F3EEFF;
+    cursor: pointer;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+#signup-btn:hover ,
+#login-btn:hover{
+    background-color: #7655D9;
+}
+.signup-card p a,
+.login-card p a {
+    background: none;
+    color: #7655D9;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline;
+}
+#booknow-container {
+    min-height: 100vh;
+    background-color: #F7F3EB;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.booknow-content {
+    width: 100%;
+    max-width: 650px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(75, 8, 126, 0.15);
+}
+
+.booknow-content h1 {
+    color: #4B087E;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.booknow-content h3 {
+    color: #202A44;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+.booknow-content label {
+    display: block;
+    color: #202A44;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.booknow-content input[type="text"],
+.booknow-content input[type="tel"],
+.booknow-content input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8C9E8;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.booknow-content input:focus {
+    border-color: #7655D9;
+}
+.eventss {
+    margin-bottom: 15px;
+    padding: 12px;
+    background-color: #F3EEFF;
+    border-radius: 10px;
+}
+
+.eventss label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.eventss input[type="checkbox"] {
+    accent-color: #4B087E;
+    width: 17px;
+    height: 17px;
+}
+#booking-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #4B087E;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+#booking-btn:hover {
+    background-color: #7655D9;
+}
