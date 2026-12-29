@@ -673,10 +673,14 @@ body {
 .eventss {
     margin-bottom: 15px;
     padding: 12px;
-       border-radius: 10px;
+    border-radius: 10px;
 }
 
-.eventss label {
+.events-list {
+    margin-bottom: 15px;
+}
+
+.events-list label {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -684,11 +688,10 @@ body {
     margin-top: 20px;
 }
 
-.eventss input[type="checkbox"] {
+.events-list input[type="checkbox"] {
     accent-color: #4B087E;
     width: 17px;
     height: 17px;
-   
 }
 #booking-btn {
     width: 100%;
